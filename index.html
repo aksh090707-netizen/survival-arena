@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1a">
+  <title>Survival Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud">
+      <div>
+        <span class="label">SCORE</span>
+        <strong id="score">0000</strong>
+      </div>
+      <div class="title">SURVIVAL ARENA</div>
+      <div class="right">
+        <span class="label">BEST</span>
+        <strong id="best">0000</strong>
+      </div>
+    </header>
+
+    <div class="arena-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Survival Arena game"></canvas>
+      <div id="startScreen" class="overlay">
+        <div class="emblem">SA</div>
+        <h1>SURVIVAL ARENA</h1>
+        <p>Outlast the swarm. Collect crystals. Stay alive.</p>
+        <button id="startButton">ENTER ARENA</button>
+        <small>WASD / Arrow Keys / Touch joystick</small>
+      </div>
+      <div id="gameOver" class="overlay hidden">
+        <span class="label">ARENA REPORT</span>
+        <h1>RUN ENDED</h1>
+        <p>Survived <strong id="finalTime">0</strong>s · Score <strong id="finalScore">0</strong></p>
+        <button id="restartButton">TRY AGAIN</button>
+      </div>
+      <div id="joystick" class="joystick"><div id="stick"></div></div>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
